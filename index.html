@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gerenciador de Tarefas</title>
+        <link rel="stylesheet" href="assets/css/style.css"/>
+    </head>
+    <body>
+        <h2>✍ Minha Lista de Tarefas</h2>
+
+        <p id="mensagem"></p>
+
+        <form id="form-tarefa">
+            <input type="hidden" id="id-tarefa"/>
+            <div>
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" placeholder="Informe um título" />
+                <p data-error-for="titulo"></p>
+            </div>
+            <div>
+                <label for="descricao">Descrição</label>
+                <input type="text" id="descricao" placeholder="Informe uma descrição" />
+                <p data-error-for="descricao"></p>
+            </div>
+            <div>
+                <label for="data-conclusao">Data Conclusão</label>
+                <input type="date" id="data-conclusao" placeholder="Informe uma data de conclusão" />
+                <p data-error-for="data-conclusao"></p>
+            </div>
+            <div>
+                <label for="concluida">Tarefa concluída</label>
+                <input type="checkbox" id="concluida" /> Sim
+                <p data-error-for="concluida"></p>
+            </div>
+            <button type="submit" id="criar-tarefa">Criar Tarefa</button>
+            <button type="submit" id="alterar-tarefa" style="display: none;">Alterar Tarefa</button>
+        </form>
+
+        <!--<h2 id="contador">0</h2>
+        <button id="remover-tudo">Remover tudo</button>-->
+        <h2>Tarefas</h2>
+        <ul id="lista-tarefas"></ul>
+
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>

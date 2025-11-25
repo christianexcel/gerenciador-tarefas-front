@@ -1,0 +1,15 @@
+form div {
+    display: block;
+}
+
+form div label {
+    display: block;
+}
+
+ul li {
+    background-color: aquamarine;
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
